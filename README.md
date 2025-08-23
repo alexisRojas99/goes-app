@@ -1,6 +1,6 @@
 #
 
-# How to run the app
+# React + TypeScript + Vite
 
 ## 1. Install dependencies
 
@@ -46,4 +46,5 @@ Project Link: [https://github.com/alexisRojas99/goes-app](https://github.com/ale
 
 ## Product List
 
-![Product List]()
+![Product List](<img width="1424" height="857" alt="image" src="https://github.com/user-attachments/assets/cec58292-ccd7-48b9-a6b3-d26090b3faff" />
+)
