@@ -40,8 +40,8 @@ Developer by _Alexis Rojas_ - rojas.estrada19@gmail.com
 
 Project Link: [https://github.com/alexisRojas99/goes-app](https://github.com/alexisRojas99/goes-app)
 
-### Screenshots
+## Screenshots
 
-## Product List
+### Product List
 
 ![Product List](https://github.com/user-attachments/assets/a6de07a4-f67e-42f1-a985-ab055e78f778)
